@@ -1,0 +1,27 @@
+
+*{
+    box-sizing:border-box;
+    
+}
+
+body {
+    
+    font-size: 16px;
+    font-family:'Times New Roman', Times, serif;
+    background-color: rgba(251, 151, 251, 0.832);
+}
+h3{
+    
+    font-weight:300;
+}
+.forecast{
+    font-size: 0.5em;
+}
+span{
+    font-size: 1em;
+}
+li:hover{
+    background-color: rgb(249, 170, 170);
+    text-decoration: underline;
+}
+
